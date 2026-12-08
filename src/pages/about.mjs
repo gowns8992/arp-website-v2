@@ -50,7 +50,6 @@ export const aboutPage = () =>
       <p>좋은 행사는 끝난 뒤에도 이야기가 남습니다. ARP는 행사를 치르는 데서 그치지 않고, 사람과 브랜드가 오래 기억할 경험을 만듭니다.</p>
       <figure class="about-image">
         <img src="/assets/img/photos/sports-field.jpg" alt="운동장에서 진행된 학교 체육대회 전경" loading="lazy" decoding="async">
-        <figcaption class="about-badge">ALL ROUND<span>ONE TEAM, ONE PLAN</span></figcaption>
       </figure>
     </div>
     <div class="about-right">

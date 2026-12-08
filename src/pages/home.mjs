@@ -92,7 +92,6 @@ const aboutSection = () => `
       <p>기획 · 연출 · 제작 · 운영을 하나의 흐름으로 관리합니다. 여러 업체를 따로 챙길 필요 없이, 한 사람과 대화하면 행사 전체가 움직입니다.</p>
       <figure class="about-image">
         <img src="/assets/img/photos/sports-award.jpg" alt="체육대회 시상식에서 단체 사진을 촬영하는 현장" loading="lazy" decoding="async">
-        <figcaption class="about-badge">ONE TEAM<span>PLAN · DIRECT · OPERATE</span></figcaption>
       </figure>
     </div>
     <div class="about-right">
@@ -109,7 +108,6 @@ const aboutSection = () => `
       </div>
       <div class="about-foot reveal">
         <a class="text-link" href="/process/">ARP의 진행 과정 ${icon('arrowUpRight')}</a>
-        <span>PLAN · DIRECT · PRODUCE · OPERATE</span>
       </div>
     </div>
   </div>
