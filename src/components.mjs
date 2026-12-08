@@ -247,7 +247,6 @@ export const heroPanel = (p) => {
   <div class="panel-media">${media}</div>
   <div class="panel-shade" aria-hidden="true"></div>
   <div class="panel-top">
-    <span class="panel-no">${p.no}</span>
     <span class="panel-en">${p.en}</span>
   </div>
   <div class="panel-copy">
@@ -588,7 +587,7 @@ export const pageWrap = ({ title, description, path, body, pageClass = '', bodyA
   <link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml" />
   <link rel="preload" href="/assets/fonts/PretendardVariable.woff2" as="font" type="font/woff2" crossorigin />
   <link rel="preload" href="/assets/fonts/ManropeVariable.woff2" as="font" type="font/woff2" crossorigin />
-  <link rel="stylesheet" href="/assets/styles.css?v=17" />
+  <link rel="stylesheet" href="/assets/styles.css?v=18" />
   <script>document.documentElement.classList.add('js');</script>
   <script type="application/ld+json">${orgJsonLd()}</script>
 </head>
