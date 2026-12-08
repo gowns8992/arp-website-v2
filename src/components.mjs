@@ -588,7 +588,7 @@ export const pageWrap = ({ title, description, path, body, pageClass = '', bodyA
   <link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml" />
   <link rel="preload" href="/assets/fonts/PretendardVariable.woff2" as="font" type="font/woff2" crossorigin />
   <link rel="preload" href="/assets/fonts/ManropeVariable.woff2" as="font" type="font/woff2" crossorigin />
-  <link rel="stylesheet" href="/assets/styles.css?v=11" />
+  <link rel="stylesheet" href="/assets/styles.css?v=12" />
   <script>document.documentElement.classList.add('js');</script>
   <script type="application/ld+json">${orgJsonLd()}</script>
 </head>
@@ -597,6 +597,6 @@ export const pageWrap = ({ title, description, path, body, pageClass = '', bodyA
   ${header(path)}
   <main id="main">${body}</main>
   ${footer()}
-  <script src="/assets/main.js?v=9" defer></script>
+  <script src="/assets/main.js?v=12" defer></script>
 </body>
 </html>`;

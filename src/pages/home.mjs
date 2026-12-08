@@ -17,7 +17,6 @@ import {
   bizRow,
   pricingPreview,
   singleItemsStrip,
-  processMini,
   testimonialCard,
   postCard,
   ctaSection,
@@ -193,7 +192,6 @@ const processSection = () => `
           .join('')}
       </div>
     </div>
-    ${processMini()}
   </div>
 </section>`;
 

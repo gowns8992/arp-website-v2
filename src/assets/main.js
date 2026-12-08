@@ -671,7 +671,7 @@
     var stepCard = function (dir) {
       pause();
       var w = getLoopWidth();
-      var cardW = (originals[0].offsetWidth || 360) + 18;
+      var cardW = (originals[0].offsetWidth || 440) + 22;
       if (dir < 0 && track.scrollLeft < cardW && w > 0) {
         track.scrollLeft += w;
       }
