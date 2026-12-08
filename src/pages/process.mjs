@@ -23,10 +23,24 @@ export const processPage = () =>
       <span class="eyebrow"><i>01</i>PROCESS</span>
       <h2 class="display" style="margin-top:14px">한 단계씩, 함께</h2>
       <p>행사 준비는 혼자 감당하기 어렵습니다. 문의부터 사후 관리까지, 각 단계에서 필요한 일을 함께 확인합니다.</p>
-      <div style="margin-top:26px;display:grid;gap:10px">
-        <a class="btn btn-dark" href="/contact/" style="justify-self:start">1단계 문의하기 ${icon('arrow')}</a>
-        <a class="text-link" href="${site.kakao}" target="_blank" rel="noopener" style="font-size:12px">카카오톡으로 바로 상담 ${icon('arrowUpRight')}</a>
+      <div class="process-summary-card">
+        <span class="process-summary-title">ARP 진행 핵심 기준</span>
+        <dl class="process-summary-list">
+          <div><dt>상담 응답</dt><dd>1시간 이내 담당자 연락</dd></div>
+          <div><dt>견적 발송</dt><dd>상담 당일 견적서 발송</dd></div>
+          <div><dt>일정 확정</dt><dd>계약금 30% 입금 시 확정</dd></div>
+          <div><dt>사전 준비</dt><dd>행사 7일 전 큐시트 확정</dd></div>
+          <div><dt>사후 관리</dt><dd>현장 사진 공유 · 만족도 확인</dd></div>
+        </dl>
+        <div class="process-side-actions">
+          <a class="btn btn-dark" href="/contact/">1단계 문의하기 ${icon('arrow')}</a>
+          <a class="btn btn-line" href="${site.kakao}" target="_blank" rel="noopener">${icon('kakao')} 카카오톡 문의</a>
+        </div>
       </div>
+      <figure class="process-side-photo">
+        <img src="/assets/img/photos/production-setup.jpg" alt="행사 사전 음향 및 무대 설치 현장" loading="lazy" decoding="async">
+        <figcaption>사전 미팅 · 큐시트 기반 현장 운영</figcaption>
+      </figure>
     </div>
     <div class="process-page-steps">
       ${processSteps
