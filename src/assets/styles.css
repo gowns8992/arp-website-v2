@@ -93,10 +93,17 @@ em, i { font-style: normal; }
 .is-light .display em, .section-deep .display em, .cta-section .display em { color: var(--lime); }
 .section-rule {
   display: block;
-  width: 34px;
-  height: 3.5px;
+  width: 56px;
+  height: 5px;
   border-radius: 2px;
   background: var(--green-2);
+}
+.mega-intro .section-rule,
+.single-head .section-rule,
+.quick-quote-head .section-rule,
+.form-head .section-rule {
+  width: 40px;
+  height: 4px;
 }
 .section-rule--light,
 .is-light .section-rule,
