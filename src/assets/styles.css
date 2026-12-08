@@ -583,8 +583,13 @@ em, i { font-style: normal; }
 .step-content h3 { margin-top: 6px; font-size: clamp(21px, 2vw, 28px); letter-spacing: -0.03em; }
 .step-lead { display: block; margin-top: 4px; font-size: 14px; font-weight: 600; color: var(--green-3); }
 .step-content p { margin-top: 8px; max-width: 620px; color: var(--muted); font-size: 14.5px; line-height: 1.65; }
-.step-chips { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 12px; }
-.step-chips span { padding: 5px 10px; border: 1px solid var(--line); border-radius: 4px; font-size: 12px; font-weight: 500; color: var(--ink); background: var(--white); white-space: nowrap; }
+.step-chips { display: flex; flex-wrap: wrap; gap: 6px 14px; margin-top: 12px; }
+.step-chips span {
+  padding: 0; border: 0; border-radius: 0; background: none;
+  font-size: 13px; font-weight: 600; letter-spacing: -0.01em;
+  color: var(--green-3); white-space: nowrap;
+}
+.step-chips span::before { content: '#'; margin-right: 1px; color: var(--green-2); font-weight: 700; }
 .process-mini { display: grid; grid-template-columns: repeat(5, 1fr); border-top: 1px solid var(--line); margin-top: clamp(32px, 4vw, 48px); }
 .process-mini-item { padding: 18px 16px 6px; border-right: 1px solid var(--line); }
 .process-mini-item:last-child { border-right: 0; }
