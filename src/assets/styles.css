@@ -1177,9 +1177,10 @@ html:not(.js) .reveal { opacity: 1; transform: none; }
   .hero { padding-top: var(--header-h); display: grid; grid-template-columns: 1fr 1fr; gap: 2px; background: var(--deep-3); }
   .collage { display: contents; }
   .hero-emblem { position: relative; left: auto; top: auto; transform: none; grid-column: 1 / -1; order: -1; padding: 24px 20px 20px; gap: 10px; }
-  .emblem-shape { width: 142px; }
+  .emblem-shape { width: 156px; padding-bottom: 6px; }
   .emblem-mark { width: 34px; }
-  .emblem-brand { font-size: 16px; }
+  .emblem-brand { font-size: 17px; }
+  .emblem-sub { font-size: 8.5px; letter-spacing: 0.08em; white-space: nowrap; }
   .emblem-tag { color: var(--deep); background: var(--green); font-size: 11px; border: 0; }
   .hero-strip { grid-column: 1 / -1; padding: 18px var(--gutter); }
   .hero-strip-inner { flex-direction: column; align-items: flex-start; gap: 14px; }
@@ -1250,7 +1251,10 @@ html:not(.js) .reveal { opacity: 1; transform: none; }
   .panel-copy, .panel--festival .panel-copy, .panel--corporate .panel-copy, .panel--sports .panel-copy { left: 14px; right: 14px; bottom: 14px; }
   .panel-desc { display: none; }
   .panel-more { margin-top: 8px; font-size: 10px; }
-  .emblem-shape { width: 128px; }
+  .emblem-shape { width: 148px; padding-bottom: 6px; }
+  .emblem-mark { width: 32px; }
+  .emblem-brand { font-size: 16px; }
+  .emblem-sub { font-size: 8px; letter-spacing: 0.06em; }
   .emblem-tag { font-size: 10px; }
   .hero-strip-copy p { font-size: 14px; }
   .hero-strip-actions { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; width: 100%; }
@@ -1360,7 +1364,8 @@ html:not(.js) .reveal { opacity: 1; transform: none; }
   .collage-panel { height: 170px; }
   .panel-ko { font-size: 15.5px; }
   .panel-en { display: none; }
-  .emblem-shape { width: 116px; }
+  .emblem-shape { width: 144px; padding-bottom: 6px; }
+  .emblem-sub { font-size: 8px; letter-spacing: 0.05em; }
   .emblem-tag { display: none; }
   .hero-emblem { padding-top: 18px; padding-bottom: 16px; }
   .stat-value { font-size: 30px; }
