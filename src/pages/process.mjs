@@ -37,10 +37,6 @@ export const processPage = () =>
           <a class="btn btn-line" href="${site.kakao}" target="_blank" rel="noopener">${icon('kakao')} 카카오톡 문의</a>
         </div>
       </div>
-      <figure class="process-side-photo">
-        <img src="/assets/img/photos/production-setup.jpg" alt="행사 사전 음향 및 무대 설치 현장" loading="lazy" decoding="async">
-        <figcaption>사전 미팅 · 큐시트 기반 현장 운영</figcaption>
-      </figure>
     </div>
     <div class="process-page-steps">
       ${processSteps
