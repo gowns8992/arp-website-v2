@@ -18,7 +18,7 @@ export const pricingPage = () =>
 <section class="pricing-hero">
   <div class="pricing-hero-inner">
     <nav class="breadcrumb" aria-label="현재 위치"><a href="/">홈</a><span aria-hidden="true">/</span><span>가격 안내</span></nav>
-    <span class="eyebrow eyebrow--light"><i></i>PRICING</span>
+    <span class="section-rule section-rule--light" aria-hidden="true"></span>
     <h1 class="display">가격 안내</h1>
     <p>행사 규모와 구성에 따라 달라지는 비용을 패키지로 정리했습니다.<br>상담 전에도 예산을 가늠할 수 있도록 모든 가격을 공개합니다.</p>
   </div>
@@ -40,7 +40,7 @@ export const pricingPage = () =>
 
     <div class="custom-quote reveal">
       <div>
-        <span class="eyebrow eyebrow--light"><i class="eyebrow-plus">${icon('plus')}</i>CUSTOM QUOTE</span>
+        <span class="section-rule section-rule--light" aria-hidden="true"></span>
         <h2 style="margin-top:14px">어떤 구성이 맞을지<br>고민된다면</h2>
         <p>행사 일정과 규모, 예산만 알려주셔도 충분합니다. 목적에 맞는 구성을 함께 정리해 드립니다.</p>
         <div class="cta-actions" style="margin-top:22px">
@@ -62,7 +62,7 @@ export const pricingPage = () =>
   <div class="page-inner">
     <div class="faq-section" style="margin-top:0">
       <div class="faq-title">
-        <span class="eyebrow"><i>FAQ</i>BEFORE YOU ASK</span>
+        <span class="section-rule" aria-hidden="true"></span>
         <h2 class="display">자주 묻는 질문</h2>
         <p>가격과 진행 방식에 대해 가장 많이 받는 질문을 모았습니다.</p>
       </div>

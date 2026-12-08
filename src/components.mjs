@@ -98,7 +98,7 @@ export const header = (path = '/') => {
           <div class="mega" id="megaMenu">
             <div class="mega-inner">
               <div class="mega-intro">
-                <span class="eyebrow"><i></i>WHAT WE DO</span>
+                <span class="section-rule" aria-hidden="true"></span>
                 <p>다양한 행사 분야를<br>하나의 팀으로 준비합니다.</p>
                 <a class="text-link" href="/business/">사업분야 전체 보기 ${icon('arrowUpRight')}</a>
               </div>
@@ -222,10 +222,10 @@ export const footer = () => `
   <a class="mobile-quick-cta" href="/contact/">${icon('mail')}<span>견적 문의</span></a>
 </div>`;
 
-export const sectionHead = ({ index = '01', eyebrow = '', title = '', desc = '', link = '', linkLabel = '', light = false }) => `
+export const sectionHead = ({ title = '', desc = '', link = '', linkLabel = '', light = false }) => `
 <div class="section-head ${light ? 'is-light' : ''} reveal">
   <div class="section-head-main">
-    <span class="eyebrow"><i>${index}</i>${eyebrow}</span>
+    <span class="section-rule ${light ? 'section-rule--light' : ''}" aria-hidden="true"></span>
     <h2 class="display">${title}</h2>
   </div>
   <div class="section-head-side">
@@ -405,7 +405,7 @@ export const pricingTabbedBlock = ({ syncUrl = false, detailed = false, prefix =
 export const singleItemsStrip = () => `
 <div class="single-items reveal">
   <div class="single-head">
-    <span class="eyebrow"><i class="eyebrow-plus">${icon('plus')}</i>SINGLE ITEMS</span>
+    <span class="section-rule" aria-hidden="true"></span>
     <h3>단품 섭외 가능</h3>
   </div>
   <div class="single-grid">
@@ -474,7 +474,7 @@ export const faqList = () => `
 export const quickQuote = (cls = '') => `
 <form class="quick-quote ${cls}" action="/contact/" method="get" data-quick-quote>
   <div class="quick-quote-head">
-    <span class="eyebrow"><i></i>QUICK QUOTE</span>
+    <span class="section-rule" aria-hidden="true"></span>
     <strong>1분이면 충분합니다</strong>
   </div>
   <label class="quick-field">
@@ -509,7 +509,7 @@ export const ctaSection = () => `
   <div class="cta-bg" aria-hidden="true"><span>LET'S MAKE IT MATTER</span></div>
   <div class="cta-inner">
     <div class="cta-copy reveal">
-      <span class="eyebrow"><i></i>START A CONVERSATION</span>
+      <span class="section-rule section-rule--light" aria-hidden="true"></span>
       <h2 class="display">완벽한 행사는<br><em>작은 대화</em>에서 시작됩니다</h2>
       <p>새로운 행사를 계획하고 계신가요?<br>ARP가 여러분의 기획이 되겠습니다.</p>
       <div class="cta-actions">
@@ -537,7 +537,7 @@ export const pageHero = ({ breadcrumb = [], en = '', title = '', desc = '', imag
       <a href="/">홈</a>
       ${breadcrumb.map((b) => `<span aria-hidden="true">/</span>${b.href ? `<a href="${b.href}">${esc(b.label)}</a>` : `<span>${esc(b.label)}</span>`}`).join('')}
     </nav>
-    <span class="eyebrow eyebrow--light"><i></i>${esc(en)}</span>
+    <span class="section-rule section-rule--light" aria-hidden="true"></span>
     <h1 class="display">${title}</h1>
     <p class="page-hero-desc">${desc}</p>
     ${
@@ -588,7 +588,7 @@ export const pageWrap = ({ title, description, path, body, pageClass = '', bodyA
   <link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml" />
   <link rel="preload" href="/assets/fonts/PretendardVariable.woff2" as="font" type="font/woff2" crossorigin />
   <link rel="preload" href="/assets/fonts/ManropeVariable.woff2" as="font" type="font/woff2" crossorigin />
-  <link rel="stylesheet" href="/assets/styles.css?v=16" />
+  <link rel="stylesheet" href="/assets/styles.css?v=17" />
   <script>document.documentElement.classList.add('js');</script>
   <script type="application/ld+json">${orgJsonLd()}</script>
 </head>
@@ -597,6 +597,6 @@ export const pageWrap = ({ title, description, path, body, pageClass = '', bodyA
   ${header(path)}
   <main id="main">${body}</main>
   ${footer()}
-  <script src="/assets/main.js?v=16" defer></script>
+  <script src="/assets/main.js?v=17" defer></script>
 </body>
 </html>`;

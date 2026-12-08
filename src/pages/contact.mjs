@@ -21,7 +21,7 @@ export const contactPage = () =>
 <section class="contact-page-section">
   <div class="contact-layout">
     <aside class="contact-side reveal">
-      <span class="eyebrow"><i>01</i>GET IN TOUCH</span>
+      <span class="section-rule" aria-hidden="true"></span>
       <h2 class="display">어떤 행사를 준비하시나요?</h2>
       <p>전화, 이메일, 카카오톡 중 편한 방법으로 문의해 주세요. 남겨주신 내용은 상담 목적으로만 사용합니다.</p>
       <div class="contact-info-list">
@@ -40,8 +40,8 @@ export const contactPage = () =>
     <div class="contact-form-card reveal">
       <div class="form-head">
         <div>
-          <span class="eyebrow"><i>02</i>QUOTE REQUEST</span>
-          <h3 style="margin-top:10px">견적 문의</h3>
+          <span class="section-rule" aria-hidden="true"></span>
+          <h3 style="margin-top:12px">견적 문의</h3>
         </div>
         <p><em style="color:var(--orange)">*</em> 표시는 필수 항목입니다.<br>상담 후 당일 견적서를 보내드립니다.</p>
       </div>
@@ -176,7 +176,7 @@ export const contactPage = () =>
   <div class="page-inner">
     <div class="faq-section">
       <div class="faq-title">
-        <span class="eyebrow"><i>FAQ</i>BEFORE YOU ASK</span>
+        <span class="section-rule" aria-hidden="true"></span>
         <h2 class="display">자주 묻는 질문</h2>
         <p>상담 전에 가장 많이 받는 질문을 모았습니다. 더 궁금한 점은 카카오톡으로 문의해 주세요.</p>
       </div>

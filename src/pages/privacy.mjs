@@ -13,7 +13,7 @@ export const privacyPage = () =>
   <div class="page-hero-shade"></div>
   <div class="page-hero-inner">
     <nav class="breadcrumb" aria-label="현재 위치"><a href="/">홈</a><span aria-hidden="true">/</span><span>문의</span><span aria-hidden="true">/</span><span>개인정보 처리방침</span></nav>
-    <span class="eyebrow eyebrow--light"><i></i>PRIVACY</span>
+    <span class="section-rule section-rule--light" aria-hidden="true"></span>
     <h1 class="display" style="font-size:clamp(40px,5.4vw,80px)">개인정보 처리방침</h1>
     <p class="page-hero-desc">올라운드플랜(이하 "회사")은 이용자의 개인정보를 중요하게 생각하며, 관련 법령을 준수합니다.</p>
   </div>

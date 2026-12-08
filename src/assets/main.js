@@ -333,6 +333,156 @@
     });
   }
 
+  /* ---------- Custom styled dropdown for all <select> ---------- */
+  var ddUid = 0;
+  function enhanceSelect(select) {
+    if (!select || select.dataset.ddReady) return;
+    select.dataset.ddReady = '1';
+    ddUid += 1;
+    var uid = ddUid;
+    var wrap = document.createElement('div');
+    wrap.className = 'dd';
+    wrap.innerHTML =
+      '<button type="button" class="dd-btn" role="combobox" aria-haspopup="listbox" aria-expanded="false" aria-controls="dd-list-' + uid + '">' +
+        '<span class="dd-value"></span>' +
+        '<svg class="dd-caret" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg>' +
+      '</button>' +
+      '<ul class="dd-list" id="dd-list-' + uid + '" role="listbox"></ul>';
+
+    select.parentNode.insertBefore(wrap, select);
+    select.classList.add('dd-native');
+    select.tabIndex = -1;
+    select.setAttribute('aria-hidden', 'true');
+
+    var btn = $('.dd-btn', wrap);
+    var list = $('.dd-list', wrap);
+    var valueEl = $('.dd-value', btn);
+    var labelText = select.getAttribute('aria-label') || (select.closest('label') ? select.closest('label').textContent.trim() : '선택');
+    btn.setAttribute('aria-label', labelText);
+    list.setAttribute('aria-label', labelText);
+    select._ddBtn = btn;
+
+    var opts = Array.prototype.slice.call(select.options).map(function (o, i) {
+      var li = document.createElement('li');
+      li.id = 'dd-' + uid + '-' + i;
+      li.setAttribute('role', 'option');
+      li.dataset.value = o.value;
+      li.dataset.index = String(i);
+      li.textContent = o.text;
+      if (!o.value) li.classList.add('dd-placeholder');
+      list.appendChild(li);
+      return li;
+    });
+    var active = 0;
+
+    function render() {
+      var i = Math.max(select.selectedIndex, 0);
+      valueEl.textContent = select.options[i] ? select.options[i].text : '';
+      btn.classList.toggle('is-empty', !select.value);
+      opts.forEach(function (li, k) {
+        li.setAttribute('aria-selected', String(k === i && !!select.value));
+      });
+      if (select.getAttribute('aria-invalid') === 'true') btn.setAttribute('aria-invalid', 'true');
+      else btn.removeAttribute('aria-invalid');
+    }
+
+    function setActive(i) {
+      active = Math.max(0, Math.min(opts.length - 1, i));
+      opts.forEach(function (li, k) { li.classList.toggle('is-active', k === active); });
+      btn.setAttribute('aria-activedescendant', opts[active].id);
+      var li = opts[active];
+      if (li.offsetTop < list.scrollTop) list.scrollTop = li.offsetTop;
+      else if (li.offsetTop + li.offsetHeight > list.scrollTop + list.clientHeight) {
+        list.scrollTop = li.offsetTop + li.offsetHeight - list.clientHeight;
+      }
+    }
+
+    function close(focusBtn) {
+      if (!wrap.classList.contains('is-open')) return;
+      wrap.classList.remove('is-open');
+      btn.setAttribute('aria-expanded', 'false');
+      if (focusBtn) btn.focus({ preventScroll: true });
+    }
+    wrap._close = function () { close(false); };
+
+    function open() {
+      $$('.dd.is-open').forEach(function (d) { if (d !== wrap && d._close) d._close(); });
+      wrap.classList.add('is-open');
+      var r = btn.getBoundingClientRect();
+      wrap.classList.toggle('drop-up', window.innerHeight - r.bottom < 290 && r.top > 290);
+      btn.setAttribute('aria-expanded', 'true');
+      setActive(Math.max(select.selectedIndex, 0));
+    }
+
+    function choose(i) {
+      select.selectedIndex = i;
+      select.dispatchEvent(new Event('change', { bubbles: true }));
+      render();
+      close(true);
+    }
+
+    btn.addEventListener('click', function (e) {
+      e.preventDefault();
+      if (wrap.classList.contains('is-open')) close(true);
+      else open();
+    });
+    list.addEventListener('click', function (e) {
+      var li = e.target.closest('[role="option"]');
+      if (li) choose(Number(li.dataset.index));
+    });
+    list.addEventListener('mousemove', function (e) {
+      var li = e.target.closest('[role="option"]');
+      if (li && Number(li.dataset.index) !== active) setActive(Number(li.dataset.index));
+    });
+
+    var typed = '';
+    var typedAt = 0;
+    btn.addEventListener('keydown', function (e) {
+      var isOpen = wrap.classList.contains('is-open');
+      if (!isOpen) {
+        if (e.key === 'ArrowDown' || e.key === 'ArrowUp' || e.key === 'Enter' || e.key === ' ') {
+          e.preventDefault();
+          open();
+        }
+        return;
+      }
+      if (e.key === 'ArrowDown') { e.preventDefault(); setActive(active + 1); }
+      else if (e.key === 'ArrowUp') { e.preventDefault(); setActive(active - 1); }
+      else if (e.key === 'Home') { e.preventDefault(); setActive(0); }
+      else if (e.key === 'End') { e.preventDefault(); setActive(opts.length - 1); }
+      else if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); choose(active); }
+      else if (e.key === 'Escape') { e.preventDefault(); e.stopPropagation(); close(true); }
+      else if (e.key === 'Tab') { close(false); }
+      else if (e.key.length === 1) {
+        var now = Date.now();
+        typed = (now - typedAt > 700 ? '' : typed) + e.key;
+        typedAt = now;
+        var hit = opts.findIndex(function (li) { return li.textContent.indexOf(typed) === 0; });
+        if (hit >= 0) setActive(hit);
+      }
+    });
+
+    document.addEventListener('click', function (e) {
+      if (!wrap.contains(e.target)) close(false);
+    });
+    var holderLabel = select.closest('label');
+    if (holderLabel) {
+      holderLabel.addEventListener('click', function (e) {
+        if (!wrap.contains(e.target) && e.target !== select) {
+          e.preventDefault();
+          open();
+        }
+      });
+    }
+    select.addEventListener('change', render);
+    if ('MutationObserver' in window) {
+      new MutationObserver(render).observe(select, { attributes: true, attributeFilter: ['aria-invalid'] });
+    }
+    render();
+  }
+
+  $$('.quick-quote select').forEach(enhanceSelect);
+
   /* ---------- Contact form & Quick quote prefill ---------- */
   var form = $('[data-quote-form]');
   if (form) {
@@ -489,7 +639,7 @@
       var bad = watched.filter(function (el) { return !checkField(el); });
       if (bad.length) {
         if (status) { status.textContent = '입력 내용을 다시 확인해 주세요.'; status.className = 'form-status is-error'; }
-        bad[0].focus();
+        bad[0]._ddBtn ? bad[0]._ddBtn.focus() : bad[0].focus();
         return;
       }
 
@@ -593,6 +743,8 @@
           if (submitBtn) submitBtn.disabled = false;
         });
     });
+    // Enhance contact form selects after prefill so displayed text matches URL params
+    $$('select', form).forEach(enhanceSelect);
   }
 
   /* ---------- Review slider (smooth auto-glide + mouse drag + buttons) ---------- */

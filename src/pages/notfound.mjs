@@ -17,7 +17,7 @@ export const notFoundPage = () =>
   </div>
   <div class="page-hero-shade"></div>
   <div class="page-hero-inner">
-    <span class="eyebrow eyebrow--light"><i>404</i>NOT FOUND</span>
+    <span class="section-rule section-rule--light" aria-hidden="true"></span>
     <h1 class="display">요청하신 페이지를<br>찾을 수 없습니다</h1>
     <p class="page-hero-desc">주소가 변경되었거나 삭제된 페이지입니다. 아래 메뉴에서 원하시는 페이지로 이동해 주세요.</p>
     <div class="page-hero-actions">

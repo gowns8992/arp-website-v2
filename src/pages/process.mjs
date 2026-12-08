@@ -20,7 +20,7 @@ export const processPage = () =>
 <section class="process-page-section">
   <div class="page-inner process-page-layout">
     <div class="process-page-left reveal">
-      <span class="eyebrow"><i>01</i>PROCESS</span>
+      <span class="section-rule" aria-hidden="true"></span>
       <h2 class="display" style="margin-top:14px">한 단계씩, 함께</h2>
       <p>행사 준비는 혼자 감당하기 어렵습니다. 문의부터 사후 관리까지, 각 단계에서 필요한 일을 함께 확인합니다.</p>
       <div class="process-summary-card">

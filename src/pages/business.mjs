@@ -173,7 +173,7 @@ export const businessDetailPage = (b) => {
 <section class="page-section page-section--white">
   <div class="page-inner split-intro">
     <div class="reveal">
-      <span class="eyebrow"><i>${b.no}</i>${b.en}</span>
+      <span class="section-rule" aria-hidden="true"></span>
       <h2 class="split-title" style="margin-top:18px">${esc(b.title)}</h2>
       <p style="margin-top:18px;color:var(--muted);font-size:14px;max-width:420px">${esc(b.long)}</p>
     </div>

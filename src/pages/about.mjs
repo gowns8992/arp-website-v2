@@ -20,7 +20,7 @@ export const aboutPage = () =>
 <section class="page-section page-section--white">
   <div class="page-inner split-intro">
     <div class="reveal">
-      <span class="eyebrow"><i>01</i>ALLROUND PLAN</span>
+      <span class="section-rule" aria-hidden="true"></span>
       <h2 class="split-title" style="margin-top:14px">ALLROUND PLAN</h2>
       <p style="margin-top:20px;color:var(--muted);font-size:14px;max-width:380px">행사의 처음부터 끝까지, 모든 방향을 계획하는 팀. 이름 그대로 움직입니다.</p>
     </div>
@@ -45,7 +45,7 @@ export const aboutPage = () =>
 <section class="page-section page-section--deep">
   <div class="page-inner about-layout">
     <div class="about-left reveal">
-      <span class="eyebrow"><i>02</i>OUR STORY</span>
+      <span class="section-rule section-rule--light" aria-hidden="true"></span>
       <h2 class="display" style="margin-top:18px">기억에 남는<br>경험을 만듭니다</h2>
       <p>좋은 행사는 끝난 뒤에도 이야기가 남습니다. ARP는 행사를 치르는 데서 그치지 않고, 사람과 브랜드가 오래 기억할 경험을 만듭니다.</p>
       <figure class="about-image">
@@ -101,7 +101,7 @@ export const aboutPage = () =>
   <div class="page-inner">
     <div class="custom-quote reveal">
       <div>
-        <span class="eyebrow eyebrow--light"><i>04</i>LOCATION</span>
+        <span class="section-rule section-rule--light" aria-hidden="true"></span>
         <h2 style="margin-top:14px">오시는 길</h2>
         <p>방문 상담은 사전 예약 후 이용해 주세요. 현장이나 온라인 미팅으로도 상담할 수 있습니다.</p>
         <div class="cta-actions" style="margin-top:22px">
