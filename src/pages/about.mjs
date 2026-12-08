@@ -1,5 +1,5 @@
 import { site, strengths, capabilities } from '../data.mjs';
-import { esc, icon, logoMark, pageHero, pageWrap, ctaSection, sectionHead } from '../components.mjs';
+import { esc, icon, pageHero, pageWrap, ctaSection, sectionHead } from '../components.mjs';
 
 export const aboutPage = () =>
   pageWrap({
@@ -22,27 +22,14 @@ export const aboutPage = () =>
     <div class="about-identity reveal">
       <span class="section-rule" aria-hidden="true"></span>
       <h2 class="split-title" style="margin-top:14px">ALLROUND PLAN</h2>
-      <div class="about-brand-panel">
-        <span class="empty-grid" aria-hidden="true"></span>
-        <div class="about-brand-head">
-          ${logoMark('about-brand-mark')}
-          <div>
-            <strong>ARP</strong>
-            <span>올라운드플랜</span>
-          </div>
-        </div>
-        <div class="about-brand-foot">
-          <span>기획</span><i></i><span>연출</span><i></i><span>제작</span><i></i><span>운영</span>
-        </div>
-      </div>
-    </div>
-    <div>
-      <div class="split-copy reveal">
+      <div class="split-copy" style="margin-top:24px">
         <p><strong>ARP(ALLROUND PLAN)</strong>는 기획부터 연출, 제작과 운영까지 한 팀으로 함께하는 행사대행 전문 팀입니다.</p>
         <p>기업행사부터 축제, 체육행사, 공연, 전시, 공식행사까지. 행사의 목적에 맞는 방법을 찾고 현장의 마지막 순간까지 책임집니다.</p>
         <p>여러 업체를 따로 챙기지 않도록 <em>기획 · 연출 · 제작 · 운영</em>을 하나의 흐름으로 관리합니다.</p>
       </div>
-      <div class="value-grid reveal">
+    </div>
+    <div>
+      <div class="value-grid value-grid--expanded reveal">
         <div class="value-item"><span>COMPANY</span><h3>상호</h3><p>올라운드플랜 (ALLROUND PLAN · ARP)</p></div>
         <div class="value-item"><span>CEO</span><h3>대표</h3><p>${site.ceo}</p></div>
         <div class="value-item"><span>BUSINESS</span><h3>사업분야</h3><p>행사 기획 · 연출 · 제작 · 운영</p></div>
