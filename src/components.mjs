@@ -59,7 +59,7 @@ const iconPaths = {
 
 export const icon = (name, cls = '') => {
   const path = iconPaths[name] || iconPaths.arrow;
-  return `<svg class="icon ${cls}" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">${path}</svg>`;
+  return `<svg class="icon icon--${name} ${cls}" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">${path}</svg>`;
 };
 
 export const logoMark = (cls = '') => `
@@ -510,10 +510,12 @@ export const ctaSection = () => `
       <span class="section-rule section-rule--light" aria-hidden="true"></span>
       <h2 class="display">완벽한 행사는<br><em>작은 대화</em>에서 시작됩니다</h2>
       <p>새로운 행사를 계획하고 계신가요?<br>ARP가 여러분의 기획이 되겠습니다.</p>
-      <div class="cta-actions">
-        <a class="btn btn-lime" href="/contact/">견적 문의 ${icon('arrowUpRight')}</a>
-        <a class="btn btn-ghost-light" href="${site.kakao}" target="_blank" rel="noopener">${icon('kakao')} 카카오톡 문의</a>
-        <a class="cta-phone" href="${site.phoneHref}">${site.phone}</a>
+      <div class="action-bar">
+        <a class="action-primary" href="/contact/">견적 문의 ${icon('arrowUpRight')}</a>
+        <span class="action-sep" aria-hidden="true"></span>
+        <a class="action-secondary" href="${site.kakao}" target="_blank" rel="noopener">${icon('kakao')} 카카오톡 문의</a>
+        <span class="action-sep" aria-hidden="true"></span>
+        <a class="action-phone" href="${site.phoneHref}">${site.phone}</a>
       </div>
     </div>
     ${quickQuote('reveal')}
@@ -586,7 +588,7 @@ export const pageWrap = ({ title, description, path, body, pageClass = '', bodyA
   <link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml" />
   <link rel="preload" href="/assets/fonts/PretendardVariable.woff2" as="font" type="font/woff2" crossorigin />
   <link rel="preload" href="/assets/fonts/ManropeVariable.woff2" as="font" type="font/woff2" crossorigin />
-  <link rel="stylesheet" href="/assets/styles.css?v=27" />
+  <link rel="stylesheet" href="/assets/styles.css?v=28" />
   <script>document.documentElement.classList.add('js');</script>
   <script type="application/ld+json">${orgJsonLd()}</script>
 </head>

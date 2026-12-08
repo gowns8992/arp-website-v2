@@ -103,9 +103,10 @@ export const aboutPage = () =>
         <span class="section-rule section-rule--light" aria-hidden="true"></span>
         <h2 style="margin-top:14px">오시는 길</h2>
         <p>방문 상담은 사전 예약 후 이용해 주세요. 현장이나 온라인 미팅으로도 상담할 수 있습니다.</p>
-        <div class="cta-actions" style="margin-top:22px">
-          <a class="btn btn-lime" href="${site.map}" target="_blank" rel="noopener">네이버 지도에서 보기 ${icon('arrowUpRight')}</a>
-          <a class="btn btn-ghost-light" href="${site.kakao}" target="_blank" rel="noopener">${icon('kakao')} 카카오톡 문의</a>
+        <div class="action-bar" style="margin-top:26px">
+          <a class="action-primary" href="${site.map}" target="_blank" rel="noopener">네이버 지도에서 보기 ${icon('arrowUpRight')}</a>
+          <span class="action-sep" aria-hidden="true"></span>
+          <a class="action-secondary" href="${site.kakao}" target="_blank" rel="noopener">${icon('kakao')} 카카오톡 문의</a>
         </div>
       </div>
       <div class="custom-steps">

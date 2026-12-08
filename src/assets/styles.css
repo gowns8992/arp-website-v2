@@ -139,9 +139,44 @@ em, i { font-style: normal; }
   white-space: nowrap;
   transition: background 0.3s, color 0.3s, border-color 0.3s, transform 0.3s var(--ease);
 }
-.btn .icon { width: 17px; height: 17px; transition: transform 0.3s var(--ease); }
+.btn .icon { width: 17px; height: 17px; transition: transform 0.25s var(--ease); }
 .btn:hover { transform: translateY(-2px); }
-.btn:hover .icon { transform: translate(3px, -3px); }
+.btn:hover .icon--arrowUpRight { transform: translate(2px, -2px); }
+.btn:hover .icon--arrow { transform: translateX(3px); }
+.btn:hover .icon--kakao, .btn:hover .icon--phone, .btn:hover .icon--mail { transform: scale(1.08); }
+
+/* Editorial inline action bar (replaces boxy dual CTA buttons on dark cards) */
+.action-bar {
+  display: inline-flex; flex-wrap: wrap; align-items: center; gap: 16px 24px;
+  margin-top: 28px;
+}
+.action-primary, .action-secondary, .action-phone {
+  position: relative; display: inline-flex; align-items: center; gap: 9px;
+  padding: 8px 0; font-size: 16px; font-weight: 700; letter-spacing: -0.02em;
+  white-space: nowrap; transition: color 0.25s var(--ease);
+}
+.action-primary { color: var(--lime); }
+.action-primary::after {
+  content: ''; position: absolute; left: 0; right: 0; bottom: 0;
+  height: 2px; background: var(--lime); transform-origin: left;
+  transition: transform 0.3s var(--ease), background-color 0.25s;
+}
+.action-primary:hover { color: var(--white); }
+.action-primary:hover::after { background: var(--white); transform: scaleX(1.04); }
+.action-primary .icon { width: 17px; height: 17px; transition: transform 0.25s var(--ease); }
+.action-primary:hover .icon--arrowUpRight { transform: translate(3px, -3px); }
+.action-secondary { color: rgba(243,246,242,0.88); font-weight: 600; }
+.action-secondary::after {
+  content: ''; position: absolute; left: 0; right: 100%; bottom: 0;
+  height: 1.5px; background: #fee500; transition: right 0.3s var(--ease);
+}
+.action-secondary:hover { color: #fee500; }
+.action-secondary:hover::after { right: 0; }
+.action-secondary .icon { width: 18px; height: 18px; transition: transform 0.25s var(--ease); }
+.action-secondary:hover .icon { transform: scale(1.1); }
+.action-phone { color: rgba(243,246,242,0.78); font: 600 15.5px/1 var(--en); }
+.action-phone:hover { color: var(--lime); }
+.action-sep { width: 1px; height: 16px; background: rgba(255,255,255,0.22); }
 .btn-lime { background: var(--lime); color: var(--deep); }
 .btn-lime:hover { background: var(--white); color: var(--deep); }
 .btn-dark { background: var(--deep); color: var(--lime); }
@@ -1324,6 +1359,9 @@ html:not(.js) .reveal { opacity: 1; transform: none; }
   .cta-actions { flex-direction: column; align-items: stretch; }
   .cta-actions .btn { width: 100%; }
   .cta-phone { text-align: center; margin-top: 4px; }
+  .action-bar { gap: 12px 18px; }
+  .action-primary, .action-secondary { font-size: 15px; }
+  .action-sep { display: none; }
   .quick-quote { padding: 20px; }
   .quick-quote-head { flex-direction: column; align-items: flex-start; }
   .footer-top { gap: 32px; }

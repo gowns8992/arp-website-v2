@@ -43,9 +43,10 @@ export const pricingPage = () =>
         <span class="section-rule section-rule--light" aria-hidden="true"></span>
         <h2 style="margin-top:14px">어떤 구성이 맞을지<br>고민된다면</h2>
         <p>행사 일정과 규모, 예산만 알려주셔도 충분합니다. 목적에 맞는 구성을 함께 정리해 드립니다.</p>
-        <div class="cta-actions" style="margin-top:22px">
-          <a class="btn btn-lime" href="/contact/">맞춤 견적 문의 ${icon('arrowUpRight')}</a>
-          <a class="btn btn-ghost-light" href="${site.kakao}" target="_blank" rel="noopener">${icon('kakao')} 카카오톡</a>
+        <div class="action-bar" style="margin-top:26px">
+          <a class="action-primary" href="/contact/">맞춤 견적 문의 ${icon('arrowUpRight')}</a>
+          <span class="action-sep" aria-hidden="true"></span>
+          <a class="action-secondary" href="${site.kakao}" target="_blank" rel="noopener">${icon('kakao')} 카카오톡 문의</a>
         </div>
       </div>
       <div class="custom-steps">
