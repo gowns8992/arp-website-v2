@@ -890,6 +890,29 @@ em, i { font-style: normal; }
 .page-section--deep { background: var(--deep); color: var(--paper); }
 .page-inner { max-width: var(--wrap); margin: 0 auto; }
 .split-intro { display: grid; grid-template-columns: 4.8fr 7.2fr; gap: clamp(28px, 5vw, 72px); align-items: start; }
+.split-intro--about { align-items: center; }
+.about-brand-panel {
+  position: relative; margin-top: 28px; padding: 34px 30px 26px;
+  border-radius: 14px; overflow: hidden;
+  background: radial-gradient(circle at 85% 15%, rgba(201,240,163,0.16), transparent 48%), linear-gradient(145deg, var(--deep-2), var(--deep-3));
+  color: var(--paper); display: flex; flex-direction: column; justify-content: space-between;
+  min-height: 280px;
+}
+.about-brand-panel .empty-grid {
+  position: absolute; inset: 0; opacity: 0.16; pointer-events: none;
+  background-image: linear-gradient(rgba(185,232,199,0.16) 1px, transparent 1px), linear-gradient(90deg, rgba(185,232,199,0.16) 1px, transparent 1px);
+  background-size: 38px 38px;
+}
+.about-brand-head { position: relative; z-index: 1; display: flex; align-items: center; gap: 18px; }
+.about-brand-mark { width: 58px; height: 58px; color: var(--lime); flex: 0 0 auto; }
+.about-brand-head strong { display: block; font: 800 30px/1 var(--en); letter-spacing: 0.06em; color: var(--white); }
+.about-brand-head span { display: block; margin-top: 6px; font-size: 14px; font-weight: 500; color: var(--green); }
+.about-brand-foot {
+  position: relative; z-index: 1; display: flex; align-items: center; justify-content: space-between;
+  padding-top: 18px; margin-top: 32px; border-top: 1px solid rgba(243,246,242,0.16);
+  font-size: 14px; font-weight: 600; color: rgba(243,246,242,0.88);
+}
+.about-brand-foot i { width: 4px; height: 4px; border-radius: 50%; background: var(--lime); opacity: 0.7; }
 .split-title { font-size: clamp(30px, 3.8vw, 52px); line-height: 1.15; letter-spacing: -0.03em; }
 .split-copy { display: grid; gap: 16px; color: var(--muted); font-size: 15.5px; line-height: 1.75; }
 .split-copy strong { color: var(--ink); font-weight: 700; }
@@ -907,8 +930,7 @@ em, i { font-style: normal; }
 .biz-card img { width: 100%; height: 100%; object-fit: cover; transition: transform 0.9s var(--ease); }
 .biz-card:hover img { transform: scale(1.06); }
 .biz-card::after { content: ''; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(8,20,15,0.12), rgba(8,20,15,0.82)); }
-.biz-card-top { position: absolute; top: 18px; left: 20px; right: 20px; z-index: 2; display: flex; justify-content: space-between; font: 700 11px/1 var(--en); letter-spacing: 0.14em; }
-.biz-card-top span:first-child { color: var(--lime); }
+.biz-card-top { position: absolute; top: 18px; left: 20px; right: 20px; z-index: 2; display: flex; justify-content: flex-end; font: 700 11px/1 var(--en); letter-spacing: 0.14em; color: rgba(255,255,255,0.86); }
 .biz-card-body { position: absolute; left: 22px; right: 22px; bottom: 22px; z-index: 2; }
 .biz-card-body h3 { font-size: clamp(22px, 2vw, 30px); letter-spacing: -0.03em; }
 .biz-card-body p { margin-top: 8px; max-width: 480px; font-size: 14px; line-height: 1.55; color: rgba(255,255,255,0.82); }

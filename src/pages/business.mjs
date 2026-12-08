@@ -67,7 +67,7 @@ export const businessPage = () =>
           (b) => `
         <a class="biz-card reveal ${b.image ? '' : 'is-empty'}" href="/business/${b.slug}/">
           ${cardMedia(b)}
-          <span class="biz-card-top"><span>${b.no}</span><span>${b.en}</span></span>
+          <span class="biz-card-top"><span>${b.en}</span></span>
           <span class="biz-card-body">
             <h3>${esc(b.title)}</h3>
             <p>${esc(b.desc)}</p>

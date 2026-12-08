@@ -1,5 +1,5 @@
 import { site, strengths, capabilities } from '../data.mjs';
-import { esc, icon, pageHero, pageWrap, ctaSection, sectionHead } from '../components.mjs';
+import { esc, icon, logoMark, pageHero, pageWrap, ctaSection, sectionHead } from '../components.mjs';
 
 export const aboutPage = () =>
   pageWrap({
@@ -18,11 +18,23 @@ export const aboutPage = () =>
     })}
 
 <section class="page-section page-section--white">
-  <div class="page-inner split-intro">
-    <div class="reveal">
+  <div class="page-inner split-intro split-intro--about">
+    <div class="about-identity reveal">
       <span class="section-rule" aria-hidden="true"></span>
       <h2 class="split-title" style="margin-top:14px">ALLROUND PLAN</h2>
-      <p style="margin-top:20px;color:var(--muted);font-size:14px;max-width:380px">행사의 처음부터 끝까지, 모든 방향을 계획하는 팀. 이름 그대로 움직입니다.</p>
+      <div class="about-brand-panel">
+        <span class="empty-grid" aria-hidden="true"></span>
+        <div class="about-brand-head">
+          ${logoMark('about-brand-mark')}
+          <div>
+            <strong>ARP</strong>
+            <span>올라운드플랜</span>
+          </div>
+        </div>
+        <div class="about-brand-foot">
+          <span>기획</span><i></i><span>연출</span><i></i><span>제작</span><i></i><span>운영</span>
+        </div>
+      </div>
     </div>
     <div>
       <div class="split-copy reveal">
