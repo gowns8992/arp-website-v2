@@ -127,6 +127,7 @@ const portfolioSection = () => `
   })}
   <div class="portfolio-mosaic">
     ${portfolio
+      .slice(0, 5)
       .map(
         (p) => `
       <a class="work-item reveal" href="/business/${p.category}/" aria-label="${esc(p.title)} — ${esc(p.categoryLabel)} 상세 페이지">

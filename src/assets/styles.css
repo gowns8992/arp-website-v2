@@ -294,17 +294,21 @@ em, i { font-style: normal; }
 .panel-img { width: 100%; height: 100%; object-fit: cover; transition: transform 1.1s var(--ease), filter 0.7s; filter: saturate(0.92) contrast(1.02); }
 .panel-shade { position: absolute; inset: 0; background: linear-gradient(180deg, rgba(8, 20, 15, 0.28) 0%, rgba(8, 20, 15, 0.06) 40%, rgba(8, 20, 15, 0.84) 100%); transition: background 0.5s; }
 .panel-top { position: absolute; top: clamp(20px, 2.2vw, 30px); left: clamp(24px, 2.4vw, 34px); right: clamp(24px, 2.4vw, 34px); display: flex; align-items: center; justify-content: space-between; z-index: 3; }
+.panel--corporate .panel-top { left: clamp(32px, 3vw, 48px); }
 .panel--festival .panel-top { left: calc(3% + 22px); }
-.panel--concert .panel-top { top: calc(4% + 18px); right: calc(4% + 22px); }
+.panel--sports .panel-top { right: clamp(36px, 3.4vw, 52px); }
+.panel--concert .panel-top { top: calc(4% + 18px); left: clamp(32px, 3vw, 48px); right: calc(4% + 22px); }
 .panel--exhibition .panel-top { top: calc(5% + 24px); left: calc(3% + 22px); right: calc(3% + 22px); }
-.panel--ceremony .panel-top { top: calc(5% + 18px); left: calc(3% + 24px); }
+.panel--ceremony .panel-top { top: calc(5% + 18px); left: calc(3% + 24px); right: clamp(36px, 3.4vw, 52px); }
 .panel-no { font: 800 12px/1 var(--en); color: var(--lime); letter-spacing: 0.08em; }
 .panel-en { font: 600 11px/1 var(--en); letter-spacing: 0.16em; opacity: 0.84; }
 .panel-copy { position: absolute; left: clamp(24px, 2.4vw, 34px); right: clamp(24px, 2.4vw, 34px); bottom: clamp(24px, 2.4vw, 34px); z-index: 3; display: flex; flex-direction: column; align-items: flex-start; }
-.panel--corporate .panel-copy { right: calc(4% + 22px); bottom: calc(3% + 24px); }
+.panel--corporate .panel-copy { left: clamp(32px, 3vw, 48px); right: calc(4% + 22px); bottom: calc(3% + 24px); }
 .panel--festival .panel-copy { left: calc(3% + 22px); bottom: clamp(44px, 4.8vw, 64px); }
-.panel--sports .panel-copy { left: calc(4% + 26px); bottom: calc(4% + 24px); }
+.panel--sports .panel-copy { left: calc(4% + 26px); right: clamp(36px, 3.4vw, 52px); bottom: calc(4% + 24px); }
+.panel--concert .panel-copy { left: clamp(32px, 3vw, 48px); }
 .panel--exhibition .panel-copy { left: calc(3% + 24px); right: calc(3% + 24px); bottom: clamp(24px, 2.6vw, 36px); }
+.panel--ceremony .panel-copy { left: calc(3% + 24px); right: clamp(36px, 3.4vw, 52px); }
 .panel-ko { display: block; font-size: clamp(18px, 1.6vw, 28px); font-weight: 800; line-height: 1.15; letter-spacing: -0.03em; white-space: nowrap; }
 .panel-desc { margin-top: 8px; max-width: 300px; font-size: 13px; line-height: 1.5; color: rgba(255,255,255,0.82); opacity: 0; transform: translateY(6px); transition: opacity 0.35s, transform 0.45s var(--ease); }
 .panel-more { display: inline-flex; align-items: center; gap: 6px; margin-top: 12px; padding-bottom: 3px; border-bottom: 1px solid rgba(255,255,255,0.6); font: 700 11px/1 var(--en); letter-spacing: 0.14em; opacity: 0; transform: translateY(6px); transition: opacity 0.35s 0.04s, transform 0.45s 0.04s var(--ease); }
@@ -1069,8 +1073,8 @@ html:not(.js) .reveal { opacity: 1; transform: none; }
   .hero-strip-inner { flex-direction: column; align-items: flex-start; gap: 14px; }
   .hero-strip-actions { width: 100%; }
   .collage-panel { grid-column: auto !important; grid-row: auto !important; height: 210px; clip-path: none !important; transform: none; }
-  .panel-top, .panel--festival .panel-top, .panel--concert .panel-top, .panel--exhibition .panel-top, .panel--ceremony .panel-top { top: 16px; left: 16px; right: 16px; }
-  .panel-copy, .panel--festival .panel-copy, .panel--corporate .panel-copy, .panel--sports .panel-copy, .panel--exhibition .panel-copy {
+  .panel-top, .panel--corporate .panel-top, .panel--festival .panel-top, .panel--sports .panel-top, .panel--concert .panel-top, .panel--exhibition .panel-top, .panel--ceremony .panel-top { top: 16px; left: 16px; right: 16px; }
+  .panel-copy, .panel--festival .panel-copy, .panel--corporate .panel-copy, .panel--sports .panel-copy, .panel--concert .panel-copy, .panel--exhibition .panel-copy, .panel--ceremony .panel-copy {
     top: auto; left: 16px; right: 16px; bottom: 16px; align-items: flex-start; text-align: left;
   }
   .panel-desc, .panel-more { opacity: 1; transform: none; }
