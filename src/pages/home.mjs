@@ -150,7 +150,7 @@ const pricingSection = () => `
       index: '05',
       eyebrow: 'PRICING',
       title: '견적 안내',
-      desc: '규모와 구성에 따라 달라지는 비용을 패키지로 정리했습니다.<br>상담 전에도 예산을 가늠할 수 있도록 모든 가격을 공개합니다.',
+      desc: '행사 규모와 구성별 패키지 가격을 투명하게 공개합니다.',
       link: '/pricing/',
       linkLabel: '가격 안내 전체 보기',
     })}
