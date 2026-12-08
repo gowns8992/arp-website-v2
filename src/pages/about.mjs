@@ -11,7 +11,7 @@ export const aboutPage = () =>
       breadcrumb: [{ label: '회사소개' }],
       en: 'ABOUT ARP',
       title: '기획부터 연출,<br>제작과 운영까지',
-      desc: '행사의 모든 순간을 함께하는 팀, ARP입니다. 행사의 목적을 먼저 이해하고 현장의 마지막 순간까지 책임집니다.',
+      desc: '행사의 모든 순간을 함께하는 팀, ARP입니다.<br>행사의 목적을 먼저 이해하고 현장의 마지막 순간까지 책임집니다.',
       image: '/assets/img/photos/production-setup.jpg',
       imageAlt: '행사장에 설치된 음향과 무대 장비',
       note: 'ARP 현장 기록',
@@ -23,9 +23,9 @@ export const aboutPage = () =>
       <span class="section-rule" aria-hidden="true"></span>
       <h2 class="split-title" style="margin-top:14px">ALLROUND PLAN</h2>
       <div class="split-copy" style="margin-top:24px">
-        <p><strong>ARP(ALLROUND PLAN)</strong>는 기획부터 연출, 제작과 운영까지 한 팀으로 함께하는 행사대행 전문 팀입니다.</p>
-        <p>기업행사부터 축제, 체육행사, 공연, 전시, 공식행사까지. 행사의 목적에 맞는 방법을 찾고 현장의 마지막 순간까지 책임집니다.</p>
-        <p>여러 업체를 따로 챙기지 않도록 <em>기획 · 연출 · 제작 · 운영</em>을 하나의 흐름으로 관리합니다.</p>
+        <p><strong>ARP(ALLROUND PLAN)</strong>는 기획부터 연출, 제작과 운영까지<br>한 팀으로 함께하는 행사대행 전문 팀입니다.</p>
+        <p>기업행사부터 축제, 체육행사, 공연, 전시, 공식행사까지.<br>행사의 목적에 맞는 방법을 찾고 현장의 마지막 순간까지 책임집니다.</p>
+        <p>여러 업체를 따로 챙기지 않도록<br><em>기획 · 연출 · 제작 · 운영</em>을 하나의 흐름으로 관리합니다.</p>
       </div>
     </div>
     <div>
@@ -46,16 +46,16 @@ export const aboutPage = () =>
     <div class="about-left reveal">
       <span class="section-rule section-rule--light" aria-hidden="true"></span>
       <h2 class="display" style="margin-top:18px">기억에 남는<br>경험을 만듭니다</h2>
-      <p>좋은 행사는 끝난 뒤에도 이야기가 남습니다. ARP는 행사를 치르는 데서 그치지 않고, 사람과 브랜드가 오래 기억할 경험을 만듭니다.</p>
+      <p>좋은 행사는 끝난 뒤에도 이야기가 남습니다.<br>ARP는 행사를 치르는 데서 그치지 않고,<br>사람과 브랜드가 오래 기억할 경험을 만듭니다.</p>
       <figure class="about-image">
         <img src="/assets/img/photos/sports-field.jpg" alt="운동장에서 진행된 학교 체육대회 전경" loading="lazy" decoding="async">
       </figure>
     </div>
     <div class="about-right">
       <div class="split-copy reveal" style="color:var(--muted-light)">
-        <p><strong style="color:var(--paper)">ARP라는 이름에는 행사의 처음부터 끝까지, 모든 방향을 빈틈없이 계획한다는 뜻을 담았습니다.</strong></p>
-        <p>행사는 수많은 준비가 맞물려 완성되는 시간입니다. 프로그램, 공간, 무대와 음향을 행사의 목적에서부터 다시 정리합니다.</p>
-        <p>정해진 패키지보다 현장에 맞는 구성을 우선합니다. 행사 후에는 현장 사진을 공유하고 결과를 돌아보며 다음 행사를 위한 기록을 남깁니다.</p>
+        <p><strong style="color:var(--paper)">ARP라는 이름에는 행사의 처음부터 끝까지,<br>모든 방향을 빈틈없이 계획한다는 뜻을 담았습니다.</strong></p>
+        <p>행사는 수많은 준비가 맞물려 완성되는 시간입니다.<br>프로그램, 공간, 무대와 음향을 행사의 목적에서부터 다시 정리합니다.</p>
+        <p>정해진 패키지보다 현장에 맞는 구성을 우선합니다.<br>행사 후에는 현장 사진을 공유하고 결과를 돌아보며 다음 행사를 위한 기록을 남깁니다.</p>
       </div>
       <div class="strength-list" style="margin-top:12px">
         ${strengths
@@ -78,7 +78,7 @@ export const aboutPage = () =>
       index: '03',
       eyebrow: 'HOW WE THINK',
       title: '한 팀으로, 하나의 흐름으로',
-      desc: '기획 · 연출 · 제작 · 운영. 다섯 가지 역할을 하나의 흐름으로 묶습니다.',
+      desc: '기획 · 연출 · 제작 · 운영.<br>다섯 가지 역할을 하나의 흐름으로 묶습니다.',
     })}
     <div class="cap-grid">
       ${capabilities
@@ -101,7 +101,7 @@ export const aboutPage = () =>
       <div>
         <span class="section-rule section-rule--light" aria-hidden="true"></span>
         <h2 style="margin-top:14px">오시는 길</h2>
-        <p>방문 상담은 사전 예약 후 이용해 주세요. 현장이나 온라인 미팅으로도 상담할 수 있습니다.</p>
+        <p>방문 상담은 사전 예약 후 이용해 주세요.<br>현장이나 온라인 미팅으로도 상담할 수 있습니다.</p>
         <div class="action-bar" style="margin-top:26px">
           <a class="action-primary" href="${site.map}" target="_blank" rel="noopener">네이버 지도에서 보기 ${icon('arrowUpRight')}</a>
           <span class="action-sep" aria-hidden="true"></span>

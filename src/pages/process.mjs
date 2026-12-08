@@ -11,7 +11,7 @@ export const processPage = () =>
       breadcrumb: [{ label: '진행 과정' }],
       en: 'HOW WE WORK',
       title: '상담부터 사후 관리까지<br>다섯 단계',
-      desc: '복잡한 행사 준비를 다섯 단계로 정리했습니다. 지금 어디까지 준비되었든, 남은 과정은 ARP가 함께합니다.',
+      desc: '복잡한 행사 준비를 다섯 단계로 정리했습니다.<br>지금 어디까지 준비되었든, 남은 과정은 ARP가 함께합니다.',
       image: '/assets/img/photos/sports-tug.jpg',
       imageAlt: '운동장에서 줄다리기 프로그램을 진행하는 현장',
       note: 'ARP 현장 기록',
@@ -64,7 +64,7 @@ export const processPage = () =>
       index: '02',
       eyebrow: 'ONE TEAM',
       title: '한 팀으로 끝까지',
-      desc: '기획 · 연출 · 제작 · 운영을 하나의 흐름으로 관리합니다. 여러 업체를 따로 챙길 필요가 없습니다.',
+      desc: '기획 · 연출 · 제작 · 운영을 하나의 흐름으로 관리합니다.<br>여러 업체를 따로 챙길 필요가 없습니다.',
     })}
     <div class="cap-grid">
       ${capabilities

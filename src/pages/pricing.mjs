@@ -42,7 +42,7 @@ export const pricingPage = () =>
       <div>
         <span class="section-rule section-rule--light" aria-hidden="true"></span>
         <h2 style="margin-top:14px">어떤 구성이 맞을지<br>고민된다면</h2>
-        <p>행사 일정과 규모, 예산만 알려주셔도 충분합니다. 목적에 맞는 구성을 함께 정리해 드립니다.</p>
+        <p>행사 일정과 규모, 예산만 알려주셔도 충분합니다.<br>목적에 맞는 구성을 함께 정리해 드립니다.</p>
         <div class="action-bar" style="margin-top:26px">
           <a class="action-primary" href="/contact/">맞춤 견적 문의 ${icon('arrowUpRight')}</a>
           <span class="action-sep" aria-hidden="true"></span>
@@ -65,7 +65,7 @@ export const pricingPage = () =>
       <div class="faq-title">
         <span class="section-rule" aria-hidden="true"></span>
         <h2 class="display">자주 묻는 질문</h2>
-        <p>가격과 진행 방식에 대해 가장 많이 받는 질문을 모았습니다.</p>
+        <p>가격과 진행 방식에 대해<br>가장 많이 받는 질문을 모았습니다.</p>
       </div>
       ${faqList()}
     </div>

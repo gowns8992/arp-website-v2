@@ -53,7 +53,7 @@ export const businessPage = () =>
       breadcrumb: [{ label: '사업분야' }],
       en: 'WHAT WE DO',
       title: '다양한 행사 분야',
-      desc: '기업행사, 축제, 체육행사, 공연, 전시, 공식행사까지. 분야마다 다른 목적과 현장의 조건을 이해하고 필요한 구성만 정확하게 준비합니다.',
+      desc: '기업행사, 축제, 체육행사, 공연, 전시, 공식행사까지.<br>분야마다 다른 목적과 현장 조건에 맞는 구성만 정확하게 준비합니다.',
       image: '/assets/img/photos/production-setup.jpg',
       imageAlt: '행사장에 설치된 음향과 무대 장비',
       note: 'ARP 현장 기록',
@@ -86,7 +86,7 @@ export const businessPage = () =>
       index: '02',
       eyebrow: 'MC & HOST',
       title: '현장을 아는 진행자',
-      desc: '행사의 성격에 맞는 MC와 공식 사회자를 배치합니다. 오프닝부터 마지막 인사까지, 현장의 흐름을 알고 진행합니다.',
+      desc: '행사의 성격에 맞는 MC와 공식 사회자를 배치합니다.<br>오프닝부터 마지막 인사까지, 현장의 흐름을 알고 진행합니다.',
     })}
     <div class="mc-grid">
       ${mcCards
@@ -111,7 +111,7 @@ export const businessPage = () =>
       index: '03',
       eyebrow: 'PRICING',
       title: '부담 없이 시작하세요',
-      desc: '모든 패키지 가격을 공개합니다. 행사 규모와 구성에 맞춰 조정할 수 있습니다.',
+      desc: '모든 패키지 가격을 공개합니다.<br>행사 규모와 구성에 맞춰 조정할 수 있습니다.',
       link: '/pricing/',
       linkLabel: '가격 안내 전체 보기',
     })}
@@ -136,7 +136,7 @@ const detailPricing = (b) => {
       index: '03',
       eyebrow: 'PRICING',
       title: '이 분야의 패키지',
-      desc: '현장 조건과 인원에 따라 필요한 구성만 선택할 수 있습니다. 모든 금액은 VAT 별도입니다.',
+      desc: '현장 조건과 인원에 따라 필요한 구성만 선택할 수 있습니다.<br>모든 금액은 VAT 별도입니다.',
       link: '/pricing/',
       linkLabel: '가격 안내 전체 보기',
     })}
@@ -175,7 +175,7 @@ export const businessDetailPage = (b) => {
     <div class="reveal">
       <span class="section-rule" aria-hidden="true"></span>
       <h2 class="split-title" style="margin-top:18px">${esc(b.title)}</h2>
-      <p style="margin-top:18px;color:var(--muted);font-size:14px;max-width:420px">${esc(b.long)}</p>
+      <p style="margin-top:18px;color:var(--muted);font-size:15px;line-height:1.7;max-width:480px">${esc(b.long).replace('. ', '.<br>')}</p>
     </div>
     <div>
       <figure class="split-image reveal ${b.image ? '' : 'is-empty'}">
@@ -201,7 +201,7 @@ export const businessDetailPage = (b) => {
       index: '02',
       eyebrow: 'SCOPE',
       title: '주요 행사와 운영 범위',
-      desc: '운영 범위는 상담하면서 필요한 만큼 맞춰 드립니다. 아래 항목은 대표적인 진행 예시입니다.',
+      desc: '운영 범위는 상담하면서 필요한 만큼 맞춰 드립니다.<br>아래 항목은 대표적인 진행 예시입니다.',
     })}
     <div class="detail-events">
       ${b.events.map((e, i) => `<div class="event-item reveal"><span>${String(i + 1).padStart(2, '0')}</span><strong>${esc(e)}</strong></div>`).join('')}

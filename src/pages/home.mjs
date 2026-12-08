@@ -54,7 +54,7 @@ const manifesto = () => `
       <span class="section-rule" aria-hidden="true"></span>
       <h2 class="display manifesto-title">All round,<br><em>all moments.</em></h2>
       <p class="manifesto-lead">행사는 하루로 끝나지 않습니다.<br>준비의 과정, 현장의 순간, 끝난 뒤에 남는 <em>이야기</em>까지.</p>
-      <p class="manifesto-copy">기획부터 연출, 제작과 운영까지 한 팀으로 목적에 맞는 행사를 끝까지 책임집니다.</p>
+      <p class="manifesto-copy">기획부터 연출, 제작과 운영까지<br>한 팀으로 목적에 맞는 행사를 끝까지 책임집니다.</p>
       <a class="text-link" href="/about/">회사소개 보기 ${icon('arrowUpRight')}</a>
     </div>
     <div class="manifesto-right">
@@ -75,7 +75,7 @@ const businessSection = () => `
     <div class="business-intro reveal">
       <span class="section-rule" aria-hidden="true"></span>
       <h2 class="display">다양한 행사 분야</h2>
-      <p>기업행사부터 공식행사까지. 분야마다 다른 목적과 현장 조건에 맞는 구성만 준비합니다.</p>
+      <p>기업행사부터 공식행사까지.<br>분야마다 다른 목적과 현장 조건에 맞는 구성만 준비합니다.</p>
       <a class="text-link" href="/business/">사업분야 전체 보기 ${icon('arrowUpRight')}</a>
     </div>
     <div class="biz-list">${businesses.map(bizRow).join('')}</div>
@@ -89,7 +89,7 @@ const aboutSection = () => `
     <div class="about-left reveal">
       <span class="section-rule section-rule--light" aria-hidden="true"></span>
       <h2 class="display">한 팀으로 끝까지</h2>
-      <p>기획 · 연출 · 제작 · 운영을 하나의 흐름으로 관리합니다. 여러 업체를 따로 챙길 필요 없이, 한 사람과 대화하면 행사 전체가 움직입니다.</p>
+      <p>기획 · 연출 · 제작 · 운영을 하나의 흐름으로 관리합니다.<br>여러 업체를 따로 챙길 필요 없이,<br>한 사람과 대화하면 행사 전체가 움직입니다.</p>
       <figure class="about-image">
         <img src="/assets/img/photos/sports-award.jpg" alt="체육대회 시상식에서 단체 사진을 촬영하는 현장" loading="lazy" decoding="async">
       </figure>
@@ -170,7 +170,7 @@ const processSection = () => `
       <div class="process-left reveal">
         <span class="section-rule" aria-hidden="true"></span>
         <h2 class="display">상담부터<br>사후 관리까지<br><em>다섯 단계</em></h2>
-        <p>복잡한 행사 준비를 다섯 단계로 정리했습니다. 지금 어디까지 준비되었든, 남은 과정은 ARP가 함께합니다.</p>
+        <p>복잡한 행사 준비를 다섯 단계로 정리했습니다.<br>지금 어디까지 준비되었든, 남은 과정은 ARP가 함께합니다.</p>
         <a class="text-link" href="/process/">진행 과정 자세히 보기 ${icon('arrowUpRight')}</a>
       </div>
       <div class="process-timeline">

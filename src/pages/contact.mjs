@@ -23,7 +23,7 @@ export const contactPage = () =>
     <aside class="contact-side reveal">
       <span class="section-rule" aria-hidden="true"></span>
       <h2 class="display">어떤 행사를 준비하시나요?</h2>
-      <p>전화, 이메일, 카카오톡 중 편한 방법으로 문의해 주세요. 남겨주신 내용은 상담 목적으로만 사용합니다.</p>
+      <p>전화, 이메일, 카카오톡 중 편한 방법으로 문의해 주세요.<br>남겨주신 내용은 상담 목적으로만 사용합니다.</p>
       <div class="contact-info-list">
         <div class="contact-info-item">${icon('phone')}<div><span>PHONE</span><a href="${site.phoneHref}">${site.phone}</a></div></div>
         <div class="contact-info-item">${icon('mail')}<div><span>EMAIL</span><a href="mailto:${site.email}">${site.email}</a></div></div>
@@ -178,7 +178,7 @@ export const contactPage = () =>
       <div class="faq-title">
         <span class="section-rule" aria-hidden="true"></span>
         <h2 class="display">자주 묻는 질문</h2>
-        <p>상담 전에 가장 많이 받는 질문을 모았습니다. 더 궁금한 점은 카카오톡으로 문의해 주세요.</p>
+        <p>상담 전에 가장 많이 받는 질문을 모았습니다.<br>더 궁금한 점은 카카오톡으로 문의해 주세요.</p>
       </div>
       ${faqList()}
     </div>
