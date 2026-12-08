@@ -81,7 +81,7 @@ export const header = (path = '/') => {
     .map(
       (b) => `
       <a class="mega-item" href="/business/${b.slug}/">
-        <span class="mega-no">${b.no}</span>
+        <span class="mega-dot" aria-hidden="true"></span>
         <span class="mega-name">${esc(b.title)}</span>
         <span class="mega-desc">${esc(b.desc)}</span>
         <span class="mega-arrow">${icon('arrowUpRight')}</span>
@@ -99,7 +99,7 @@ export const header = (path = '/') => {
             <div class="mega-inner">
               <div class="mega-intro">
                 <span class="eyebrow"><i></i>WHAT WE DO</span>
-                <p>여섯 가지 행사 분야를<br>하나의 팀으로 준비합니다.</p>
+                <p>다양한 행사 분야를<br>하나의 팀으로 준비합니다.</p>
                 <a class="text-link" href="/business/">사업분야 전체 보기 ${icon('arrowUpRight')}</a>
               </div>
               <div class="mega-grid">${megaItems}</div>
@@ -112,7 +112,7 @@ export const header = (path = '/') => {
     })
     .join('');
   const mobileBusinessLinks = businesses
-    .map((b) => `<a href="/business/${b.slug}/"><span>${b.no}</span>${esc(b.title)}${icon('arrowUpRight')}</a>`)
+    .map((b) => `<a href="/business/${b.slug}/"><i class="mobile-biz-dot" aria-hidden="true"></i>${esc(b.title)}${icon('arrowUpRight')}</a>`)
     .join('');
   return `
 <header class="site-header" id="siteHeader">
@@ -588,7 +588,7 @@ export const pageWrap = ({ title, description, path, body, pageClass = '', bodyA
   <link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml" />
   <link rel="preload" href="/assets/fonts/PretendardVariable.woff2" as="font" type="font/woff2" crossorigin />
   <link rel="preload" href="/assets/fonts/ManropeVariable.woff2" as="font" type="font/woff2" crossorigin />
-  <link rel="stylesheet" href="/assets/styles.css?v=14" />
+  <link rel="stylesheet" href="/assets/styles.css?v=16" />
   <script>document.documentElement.classList.add('js');</script>
   <script type="application/ld+json">${orgJsonLd()}</script>
 </head>
@@ -597,6 +597,6 @@ export const pageWrap = ({ title, description, path, body, pageClass = '', bodyA
   ${header(path)}
   <main id="main">${body}</main>
   ${footer()}
-  <script src="/assets/main.js?v=12" defer></script>
+  <script src="/assets/main.js?v=16" defer></script>
 </body>
 </html>`;

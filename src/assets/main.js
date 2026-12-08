@@ -289,12 +289,24 @@
   /* ---------- Process progress line ---------- */
   var timeline = $('.process-timeline');
   if (timeline) {
+    var steps = $$('.process-step', timeline);
     var updateProgress = function () {
-      var rect = timeline.getBoundingClientRect();
+      var dots = steps.map(function (s) { return $('.step-no', s); }).filter(Boolean);
+      if (dots.length < 2) return;
+      var firstRect = dots[0].getBoundingClientRect();
+      var lastRect = dots[dots.length - 1].getBoundingClientRect();
+      var lineStart = firstRect.top + firstRect.height / 2;
+      var lineMax = Math.max(lastRect.top + lastRect.height / 2 - lineStart, 1);
+      timeline.style.setProperty('--track-h', lineMax + 'px');
       var vh = window.innerHeight;
-      var total = rect.height || 1;
-      var passed = Math.min(Math.max(vh * 0.55 - rect.top, 0), total);
-      timeline.style.setProperty('--progress', (passed / total) * 100 + '%');
+      var passed = Math.min(Math.max(vh * 0.58 - lineStart, 0), lineMax);
+      timeline.style.setProperty('--progress', passed + 'px');
+      steps.forEach(function (step, idx) {
+        var dot = dots[idx];
+        if (!dot) return;
+        var dotCenter = dot.getBoundingClientRect().top + dot.offsetHeight / 2;
+        step.classList.toggle('is-reached', dotCenter <= lineStart + passed + 4);
+      });
     };
     window.addEventListener('scroll', updateProgress, { passive: true });
     window.addEventListener('resize', updateProgress);
