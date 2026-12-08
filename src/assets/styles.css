@@ -97,11 +97,13 @@ em, i { font-style: normal; }
   color: var(--muted);
 }
 .eyebrow i {
-  display: inline-grid; place-items: center;
+  display: inline-flex; align-items: center; justify-content: center;
   min-width: 24px; height: 24px; padding: 0 7px;
   border: 1px solid var(--line-strong); border-radius: 999px;
-  font: 700 11px/1 var(--en); letter-spacing: 0.04em; color: var(--green-3);
+  font: 700 11px/1 var(--en); letter-spacing: 0; color: var(--green-3);
 }
+.eyebrow i.eyebrow-plus { width: 24px; padding: 0; }
+.eyebrow i.eyebrow-plus .icon { width: 11px; height: 11px; stroke-width: 2.3; }
 .eyebrow i:empty { width: 6px; min-width: 6px; height: 6px; padding: 0; border: 0; border-radius: 50%; background: currentColor; opacity: 0.6; }
 .eyebrow--light { color: var(--muted-light); }
 .eyebrow--light i { border-color: rgba(255,255,255,0.28); color: var(--lime); }

@@ -40,7 +40,7 @@ export const pricingPage = () =>
 
     <div class="custom-quote reveal">
       <div>
-        <span class="eyebrow eyebrow--light"><i>+</i>CUSTOM QUOTE</span>
+        <span class="eyebrow eyebrow--light"><i class="eyebrow-plus">${icon('plus')}</i>CUSTOM QUOTE</span>
         <h2 style="margin-top:14px">어떤 구성이 맞을지<br>고민된다면</h2>
         <p>행사 일정과 규모, 예산만 알려주셔도 충분합니다. 목적에 맞는 구성을 함께 정리해 드립니다.</p>
         <div class="cta-actions" style="margin-top:22px">
