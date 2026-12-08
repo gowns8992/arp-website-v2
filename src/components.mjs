@@ -121,7 +121,7 @@ export const header = (path = '/') => {
     <nav class="main-nav" aria-label="주요 메뉴">${navItems}</nav>
     <div class="header-actions">
       <a class="header-phone" href="${site.phoneHref}" aria-label="전화 문의 ${site.phone}">${icon('phone')}<span>${site.phone}</span></a>
-      <a class="btn btn-lime header-cta" href="/contact/">견적 문의 ${icon('arrowUpRight')}</a>
+      <a class="header-cta" href="/contact/">견적 문의 ${icon('arrowUpRight')}</a>
       <button class="menu-toggle" type="button" aria-label="메뉴 열기" aria-expanded="false" aria-controls="mobileMenu">
         <span></span><span></span>
       </button>
@@ -588,7 +588,7 @@ export const pageWrap = ({ title, description, path, body, pageClass = '', bodyA
   <link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml" />
   <link rel="preload" href="/assets/fonts/PretendardVariable.woff2" as="font" type="font/woff2" crossorigin />
   <link rel="preload" href="/assets/fonts/ManropeVariable.woff2" as="font" type="font/woff2" crossorigin />
-  <link rel="stylesheet" href="/assets/styles.css?v=29" />
+  <link rel="stylesheet" href="/assets/styles.css?v=30" />
   <script>document.documentElement.classList.add('js');</script>
   <script type="application/ld+json">${orgJsonLd()}</script>
 </head>
