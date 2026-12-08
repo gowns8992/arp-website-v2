@@ -1,0 +1,14 @@
+{
+  "name": "arp-website-v2",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "ALLROUND PLAN (ARP) 홈페이지 v2 — Vibrant 에디토리얼 리디자인 개선판",
+  "scripts": {
+    "build": "node build.mjs",
+    "serve": "node serve.mjs"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
