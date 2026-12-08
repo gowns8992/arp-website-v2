@@ -1178,7 +1178,8 @@ html:not(.js) .reveal { opacity: 1; transform: none; }
   .emblem-tag { color: var(--deep); background: var(--green); font-size: 11px; border: 0; }
   .hero-strip { grid-column: 1 / -1; padding: 18px var(--gutter); }
   .hero-strip-inner { flex-direction: column; align-items: flex-start; gap: 14px; }
-  .hero-strip-actions { width: 100%; }
+  .hero-strip-actions { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; width: 100%; }
+  .hero-strip-actions .btn { min-height: 48px; padding: 0 14px; font-size: 14.5px; width: 100%; }
   .collage-panel { grid-column: auto !important; grid-row: auto !important; height: 210px; clip-path: none !important; transform: none; }
   .panel-top, .panel--corporate .panel-top, .panel--festival .panel-top, .panel--sports .panel-top, .panel--concert .panel-top, .panel--exhibition .panel-top, .panel--ceremony .panel-top { top: 16px; left: 16px; right: 16px; }
   .panel-copy, .panel--festival .panel-copy, .panel--corporate .panel-copy, .panel--sports .panel-copy, .panel--concert .panel-copy, .panel--exhibition .panel-copy, .panel--ceremony .panel-copy {
@@ -1247,8 +1248,8 @@ html:not(.js) .reveal { opacity: 1; transform: none; }
   .emblem-shape { width: 128px; }
   .emblem-tag { font-size: 10px; }
   .hero-strip-copy p { font-size: 14px; }
-  .hero-strip-actions { flex-direction: column; align-items: stretch; }
-  .hero-strip-actions .btn { width: 100%; }
+  .hero-strip-actions { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; width: 100%; }
+  .hero-strip-actions .btn { min-height: 48px; padding: 0 12px; font-size: 14.5px; width: 100%; }
   .hero-marquee { padding: 11px 0; }
   .marquee-item { font-size: 12.5px; }
   .stats-inner { grid-template-columns: 1fr 1fr; }
@@ -1315,7 +1316,8 @@ html:not(.js) .reveal { opacity: 1; transform: none; }
   .footer-copy { flex-direction: column; gap: 6px; }
   .page-hero h1, .pricing-hero h1 { font-size: clamp(30px, 8.5vw, 46px); }
   .page-hero-desc, .pricing-hero p { font-size: 14px; }
-  .page-hero-actions .btn { min-height: 46px; padding: 0 18px; font-size: 13px; }
+  .page-hero-actions { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; width: 100%; }
+  .page-hero-actions .btn { min-height: 48px; padding: 0 12px; font-size: 14px; width: 100%; }
   .breadcrumb { margin-bottom: 16px; }
   .biz-card { aspect-ratio: 1.25; }
   .biz-card-body { left: 18px; right: 18px; bottom: 18px; }

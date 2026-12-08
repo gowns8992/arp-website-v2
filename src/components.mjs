@@ -277,8 +277,8 @@ export const hero = () => `
         <p>기획부터 연출, 제작과 운영까지 행사의 모든 순간을 완성합니다.</p>
       </div>
       <div class="hero-strip-actions">
-        <a class="btn btn-lime" href="/contact/">견적 문의 ${icon('arrowUpRight')}</a>
-        <a class="btn btn-ghost-light" href="/pricing/">가격 안내 보기 ${icon('arrow')}</a>
+        <a class="btn btn-lime" href="/contact/">견적 문의</a>
+        <a class="btn btn-ghost-light" href="/pricing/">가격 안내</a>
       </div>
     </div>
   </div>
@@ -541,7 +541,7 @@ export const pageHero = ({ breadcrumb = [], en = '', title = '', desc = '', imag
     <p class="page-hero-desc">${desc}</p>
     ${
       cta
-        ? `<div class="page-hero-actions"><a class="btn btn-lime" href="/contact/">견적 문의 ${icon('arrowUpRight')}</a><a class="btn btn-ghost-light" href="/pricing/">가격 안내 보기 ${icon('arrow')}</a></div>`
+        ? `<div class="page-hero-actions"><a class="btn btn-lime" href="/contact/">견적 문의</a><a class="btn btn-ghost-light" href="/pricing/">가격 안내</a></div>`
         : ''
     }
     ${note ? `<span class="page-hero-note">${esc(note)}</span>` : ''}
@@ -587,7 +587,7 @@ export const pageWrap = ({ title, description, path, body, pageClass = '', bodyA
   <link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml" />
   <link rel="preload" href="/assets/fonts/PretendardVariable.woff2" as="font" type="font/woff2" crossorigin />
   <link rel="preload" href="/assets/fonts/ManropeVariable.woff2" as="font" type="font/woff2" crossorigin />
-  <link rel="stylesheet" href="/assets/styles.css?v=22" />
+  <link rel="stylesheet" href="/assets/styles.css?v=23" />
   <script>document.documentElement.classList.add('js');</script>
   <script type="application/ld+json">${orgJsonLd()}</script>
 </head>
