@@ -414,9 +414,14 @@ em, i { font-style: normal; }
 .biz-row-en { font: 700 11.5px/1 var(--en); letter-spacing: 0.14em; color: var(--muted); }
 .biz-row-title { font-size: clamp(21px, 1.85vw, 27px); font-weight: 800; letter-spacing: -0.03em; line-height: 1.2; }
 .biz-row-desc { font-size: 15px; line-height: 1.6; color: var(--muted); max-width: none; }
-.biz-row-tags { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 4px; }
-.biz-row-tags i { padding: 4px 10px; border: 1px solid transparent; border-radius: 3px; font-size: 12.5px; font-weight: 500; color: var(--deep); background: var(--paper); white-space: nowrap; transition: background-color 0.3s, border-color 0.3s; }
-.biz-row:hover .biz-row-tags i, .biz-row.is-active .biz-row-tags i { background: var(--white); border-color: var(--line); }
+.biz-row-tags { display: flex; flex-wrap: wrap; gap: 6px 14px; margin-top: 6px; }
+.biz-row-tags i {
+  padding: 0; border: 0; border-radius: 0; background: none;
+  font-size: 13px; font-weight: 600; letter-spacing: -0.01em;
+  color: var(--green-3); white-space: nowrap; transition: color 0.25s;
+}
+.biz-row-tags i::before { content: '#'; margin-right: 1px; color: var(--green-2); font-weight: 700; }
+.biz-row:hover .biz-row-tags i, .biz-row.is-active .biz-row-tags i { color: var(--deep); background: none; border: 0; }
 .biz-row-arrow { width: 44px; height: 44px; border: 1px solid var(--line-strong); border-radius: 50%; display: grid; place-items: center; transition: background-color 0.45s var(--ease), color 0.45s var(--ease), transform 0.55s var(--ease); }
 .biz-row-arrow .icon { width: 18px; height: 18px; }
 .biz-row:hover .biz-row-arrow, .biz-row.is-active .biz-row-arrow { background: var(--deep); color: var(--lime); transform: rotate(45deg); }
