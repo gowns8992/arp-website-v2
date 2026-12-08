@@ -34,7 +34,7 @@ export const portfolioPage = () =>
     ${sectionHead({
       index: '01',
       eyebrow: 'ARCHIVE',
-      title: '실제 현장 사진 기록',
+      title: 'ARP의 현장',
       desc: '네이버 블로그에 공개된 실제 행사 기록입니다. 사진을 클릭하면 해당 분야 상세 페이지로 이동합니다.',
     })}
     <div class="portfolio-filters" role="group" aria-label="포트폴리오 분야 필터">
