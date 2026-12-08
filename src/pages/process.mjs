@@ -33,7 +33,7 @@ export const processPage = () =>
           <div><dt>사후 관리</dt><dd>현장 사진 공유 · 만족도 확인</dd></div>
         </dl>
         <div class="process-side-actions">
-          <a class="btn btn-dark" href="/contact/">1단계 문의하기 ${icon('arrow')}</a>
+          <a class="btn btn-dark" href="/contact/">견적 문의하기 ${icon('arrow')}</a>
           <a class="btn btn-line" href="${site.kakao}" target="_blank" rel="noopener">${icon('kakao')} 카카오톡 문의</a>
         </div>
       </div>
