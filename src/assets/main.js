@@ -258,14 +258,20 @@
 
   /* ---------- Business preview swap ---------- */
   var bizRows = $$('[data-biz]');
+  var bizList = $('.biz-list');
   var previewFrame = $('.biz-preview-frame');
   if (bizRows.length && previewFrame) {
     var previewCaption = $('[data-preview-caption]');
     var previewCount = $('[data-preview-count]');
-    var activatePreview = function (slug) {
-      bizRows.forEach(function (r) {
-        r.classList.toggle('is-active', r.getAttribute('data-biz') === slug);
-      });
+    var clearActiveRows = function () {
+      bizRows.forEach(function (r) { r.classList.remove('is-active'); });
+    };
+    var activatePreview = function (slug, markRow) {
+      if (markRow) {
+        bizRows.forEach(function (r) {
+          r.classList.toggle('is-active', r.getAttribute('data-biz') === slug);
+        });
+      }
       $$('[data-preview]', previewFrame).forEach(function (el) {
         var on = el.getAttribute('data-preview') === slug;
         el.classList.toggle('is-active', on);
@@ -278,12 +284,18 @@
         if (previewCount && no) previewCount.textContent = 'FIELD ' + no.textContent + ' / 06';
       }
     };
-    activatePreview(bizRows[0].getAttribute('data-biz'));
     bizRows.forEach(function (row) {
       var slug = row.getAttribute('data-biz');
-      row.addEventListener('mouseenter', function () { activatePreview(slug); });
-      row.addEventListener('focus', function () { activatePreview(slug); });
+      row.addEventListener('mouseenter', function () { activatePreview(slug, true); });
+      row.addEventListener('focus', function () { activatePreview(slug, true); });
+      row.addEventListener('pointerdown', function () { activatePreview(slug, true); });
     });
+    if (bizList) {
+      bizList.addEventListener('mouseleave', clearActiveRows);
+      bizList.addEventListener('focusout', function (e) {
+        if (!bizList.contains(e.relatedTarget)) clearActiveRows();
+      });
+    }
   }
 
   /* ---------- Process progress line ---------- */
