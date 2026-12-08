@@ -434,12 +434,12 @@ em, i { font-style: normal; }
   padding-top: 18px; border-top: 1px solid var(--line);
 }
 .manifesto-tags span {
-  display: flex; flex-direction: column; align-items: flex-start; gap: 6px;
-  padding: 2px 14px; border: 0; border-left: 1px solid var(--line); border-radius: 0;
+  display: flex; flex-direction: column; align-items: center; text-align: center; gap: 6px;
+  padding: 2px 10px; border: 0; border-left: 1px solid var(--line); border-radius: 0;
   background: none; font-size: 15px; font-weight: 700; letter-spacing: -0.02em;
   color: var(--ink); white-space: nowrap;
 }
-.manifesto-tags span:first-child { border-left: 0; padding-left: 0; }
+.manifesto-tags span:first-child { border-left: 0; }
 .manifesto-tags span:last-child { color: var(--green-3); }
 .manifesto-tags b { font: 700 11px/1 var(--en); letter-spacing: 0.08em; color: var(--green-2); }
 
@@ -1316,7 +1316,7 @@ html:not(.js) .reveal { opacity: 1; transform: none; }
   .manifesto-title { font-size: clamp(34px, 10vw, 48px); }
   .manifesto-lead { font-size: 17px; }
   .manifesto-copy { gap: 14px; font-size: 14px; }
-  .manifesto-tags { display: flex; flex-wrap: wrap; gap: 12px 18px; padding-top: 14px; }
+  .manifesto-tags { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px 20px; padding-top: 14px; }
   .manifesto-tags span { padding: 0; border-left: 0; font-size: 14px; gap: 3px; }
   .biz-row { grid-template-columns: 24px 64px minmax(0, 1fr) 30px; gap: 10px; padding: 15px 0; }
   .biz-row-thumb { width: 64px; height: 52px; }
