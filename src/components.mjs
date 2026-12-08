@@ -267,7 +267,6 @@ export const hero = () => `
         <span class="emblem-brand">ARP</span>
         <span class="emblem-sub">ALLROUND PLAN</span>
       </div>
-      <span class="emblem-tag">We make events matter.</span>
     </div>
   </div>
   <div class="hero-strip">
